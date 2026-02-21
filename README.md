@@ -4,7 +4,7 @@ Implementação do **Scaled Dot-Product Attention** com base no artigo *"Attenti
 
 ## Fórmula implementada
 
-O aluno deve basear a implementação na fórmula:
+A implementação foi baseada na fórmula:
 
 **Attention(Q, K, V) = softmax( (Q K^T) / √(d_k) ) V**
 
